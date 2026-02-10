@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pravin P K - Portfolio</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      margin: 0;
+      scroll-behavior: smooth;
+      background: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%);
+      overflow-x: hidden;
+    }
+
+    /* Starry Background */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: transparent url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+      animation: twinkle 10s linear infinite;
+      z-index: -1;
+    }
+
+    @keyframes twinkle {
+      from {opacity: 0.8;}
+      50% {opacity: 1;}
+      to {opacity: 0.8;}
+    }
+
+    /* Glitter Text Effect */
+    .glitter {
+      background: linear-gradient(90deg, #FFD700, #fff, #FFD700);
+      background-size: 200% 200%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmer 3s infinite linear;
+    }
+
+    @keyframes shimmer {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.7);
+      padding: 15px;
+      text-align: center;
+      z-index: 1000;
+      backdrop-filter: blur(10px);
+    }
+
+    nav a {
+      color: #FFD700;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #fff;
+      text-shadow: 0 0 10px #fff;
+    }
+
+    header {
+      text-align: center;
+      padding: 140px 20px 80px;
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      margin-bottom: 15px;
+      animation: fadeInDown 2s ease;
+    }
+
+    header h2 {
+      font-size: 1.6rem;
+      font-weight: 300;
+      animation: fadeInUp 2s ease;
+      opacity: 0.9;
+    }
+
+    @keyframes fadeInDown {
+      from {opacity: 0; transform: translateY(-50px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(50px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    section {
+      max-width: 900px;
+      margin: 100px auto;
+      padding: 50px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 15px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 0 25px rgba(255,215,0,0.3);
+      transition: transform 0.3s ease;
+    }
+
+    section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 35px rgba(255,215,0,0.5);
+    }
+
+    section h3 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #FFD700;
+      display: inline-block;
+      padding-bottom: 5px;
+      color: #FFD700;
+    }
+
+    section p, section ul {
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    .contact-info {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+      line-height: 1.8;
+    }
+
+    .contact a {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 25px;
+      border: 2px solid #FFD700;
+      border-radius: 30px;
+      text-decoration: none;
+      color: #FFD700;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .contact a:hover {
+      background: #FFD700;
+      color: #0f2027;
+      box-shadow: 0 0 15px #FFD700;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#resume">Resume</a>
+    <a href="#projects">Projects</a>
+    <a href="#internship">Internship</a>
+    <a href="#contact">Contact Me</a>
+  </nav>
+
+  <header>
+    <h1 class="glitter">Pravin P K</h1>
+    <h2 class="glitter">Mechatronics Engineering</h2>
+    <h2>Kumaraguru College of Technology</h2>
+  </header>
+
+  <section id="about">
+    <h3>About Me</h3>
+    <p>
+      I am a passionate student in the field of Mechatronics, eager to explore innovations in automation, robotics, and advanced manufacturing. My academic journey at Kumaraguru College of Technology has equipped me with strong technical skills and a drive to contribute to cutting-edge engineering solutions.
+    </p>
+  </section>
+
+  <section id="resume">
+    <h3>Resume</h3>
+    <p>
+      Download my resume: <a href="resume.pdf" target="_blank">Click Here</a>
+    </p>
+  </section>
+
+  <section id="projects">
+    <h3>Projects</h3>
+    <ul>
+      <li>Robotics automation prototypes</li>
+      <li>IoT-based monitoring systems</li>
+      <li>CAD/CAM design and simulation</li>
+      <li>Control systems integration</li>
+    </ul>
+  </section>
+
+  <section id="internship">
+    <h3>Internship</h3>
+    <p>
+      Completed internship at <strong>Skyline Automation</strong> where I worked on automation systems, robotics integration, and IoT applications. 
+      This experience gave me hands-on exposure to industrial mechatronics, collaborative engineering projects, and real-world problem solving in automation technologies.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h3>Contact Me</h3>
+    <div class="contact-info">
+      <p><strong>Name:</strong> Pravin P K</p>
+      <p><strong>Mobile No:</strong> 6374745851</p>
+      <p><strong>Email:</strong> pravin.portfolio@example.com</p>
+      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/your-linkedin" target="_blank">linkedin.com/in/your-linkedin</a></p>
+      <p><strong>GitHub:</strong> <a href="https://github.com/your-github" target="_blank">github.com/your-github</a></p>
+    </div>
+    <div class="contact">
+      <a href="tel:6374745851">Call Me</a>
+      <a href="mailto:pravin.portfolio@example.com">Email Me</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Pravin P K | Portfolio Website
+  </footer>
+</body>
+</html>
